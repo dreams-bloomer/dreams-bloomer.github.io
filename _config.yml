@@ -1,8 +1,0 @@
-title: "dreams-bloomer"
-description: "dreams-bloomer official site"
-lang: en
-url: "https://dreamsbloomer.com"
-baseurl: ""
-
-plugins:
-  - jekyll-seo-tag

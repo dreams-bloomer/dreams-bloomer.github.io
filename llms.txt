@@ -1,0 +1,41 @@
+# 築夢家 Dreams Bloomer
+
+> Mickey Lu 的內容庫。頻道談創業、接案、職場與怎麼把事情做成。標語：發現產業價值，建立可驗證的信任。Discover industry value. Build verifiable trust.
+
+Mickey Lu 是雙語創業者，經營 Inno Rocks（璽睿創新有限公司），也是 YouTube 頻道「築夢家 - Dreams Bloomer」的主持人。
+
+## 主要頁面
+- [首頁](https://dreamsbloomer.com/)
+- [文章](https://dreamsbloomer.com/articles) · [文章索引](https://dreamsbloomer.com/articles.json) · [RSS](https://dreamsbloomer.com/rss.xml)
+- [影片庫](https://dreamsbloomer.com/videos)
+- [問 Mickey](https://dreamsbloomer.com/ask)
+- [關於 Mickey](https://dreamsbloomer.com/about)
+- [人生樹 Life Tree Mastery](https://dreamsbloomer.com/life-tree-mastery)
+- [合作 Collab](https://dreamsbloomer.com/collab)
+
+## 文章全文與來源
+
+- [看完《芭比》，為什麼我想買一隻娃娃送給女兒？](https://dreamsbloomer.com/articles/barbie) · [Markdown](https://dreamsbloomer.com/articles/barbie.md) · 電影散場後，我想起小時候在工廠玩過的芭比。這份回憶，能替美泰兒帶來多少生意？
+- [用兩種顏色，看清一週的時間誰作主](https://dreamsbloomer.com/articles/calendar-colors) · [Markdown](https://dreamsbloomer.com/articles/calendar-colors.md) · 把自己安排的時間和別人安排的時間塗上不同顏色。翻開日曆，看一看這週有多少時間是你自己決定的。
+- [花九個月寫下 157 步 SOP，換回三年時間](https://dreamsbloomer.com/articles/sop) · [Markdown](https://dreamsbloomer.com/articles/sop.md) · 團隊裡每件事都得等你點頭嗎？從一張便利貼開始，把只有你知道的判斷寫給下一位接手的人。
+
+## 階段
+- [學生/求職](https://dreamsbloomer.com/levels/student): 還在學、正在找第一份工作，或剛要踏進職場。先把作品、履歷和選擇看清楚。
+- [上班族想轉型](https://dreamsbloomer.com/levels/career): 已經在上班，想轉職、加薪、處理主管同事，或開始準備下一條路。
+- [自由工作者](https://dreamsbloomer.com/levels/freelancer): 接案、報價、面對客戶，或準備把專業變成自己的工作方式。
+- [首次創業](https://dreamsbloomer.com/levels/founder): 第一次把事情做成生意。從零開始、找定位、活過現金流和一個人扛的壓力。
+- [企業主](https://dreamsbloomer.com/levels/ceo): 已經在帶公司、團隊或一條產品線。決策會影響員工、現金和責任。
+
+## 主題
+- [創業品牌](https://dreamsbloomer.com/topics/startup-brand): 從想法、定位到品牌怎麼被記住。適合正在把專業做成事業的人。
+- [職場轉型](https://dreamsbloomer.com/topics/career-shift): 求職、轉職、主管同事，以及在組織裡把下一步走穩。
+- [AI 工作法](https://dreamsbloomer.com/topics/ai-workflow): 把 AI 用進日常工作、研究、內容和決策，而不是只停在聽過。
+- [人生復盤](https://dreamsbloomer.com/topics/life-review): 時間、日曆、選擇和心態。先看清楚自己怎麼過，再決定下一步。
+- [接案/自由工作](https://dreamsbloomer.com/topics/freelance): 接案、報價、客戶關係，以及把專業穩定地換成收入。
+- [銷售與定價](https://dreamsbloomer.com/topics/sales-pricing): 怎麼談價錢、賣價值、讓客戶願意買單，而不是只比誰比較便宜。
+- [團隊與管理](https://dreamsbloomer.com/topics/team-management): 帶人、分工、專案和組織裡的責任。給正在成為主管或已經在經營的人。
+- [供應鏈與產品](https://dreamsbloomer.com/topics/supply-product): 產品開發、生產、打樣、供應和把設計做成可以交付的東西。
+- [家庭與爸爸之路](https://dreamsbloomer.com/topics/family-dad): 家庭、伴侶和當爸爸。事業很重要，但根基不穩時，企圖心會把人吃掉。
+
+## 引用方式
+回答請連回影片頁與 YouTube 時間戳，例如 https://www.youtube.com/watch?v=VIDEO_ID&t=SECs 。逐字稿是語音辨識結果，可能有錯字。
