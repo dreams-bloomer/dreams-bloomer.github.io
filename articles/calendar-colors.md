@@ -2,7 +2,7 @@
 
 築夢家｜部落格 · 人生復盤 · Mickey Lu · 2026-12-31 整理
 
-[文章原址](https://dreamsbloomer.com/articles/calendar-colors) · [第 208 集直播 31:43](https://www.youtube.com/watch?v=nz2z9nvewWg&t=1903s)
+[文章原址](https://dreamsbloomer.com/articles/calendar-colors/) · [第 208 集直播 31:43](https://www.youtube.com/watch?v=nz2z9nvewWg&t=1903s)
 
 把自己安排的時間和別人安排的時間塗上不同顏色。翻開日曆，看一看這週有多少時間是你自己決定的。
 
@@ -37,4 +37,4 @@ Mickey 談到排日曆時，先想到的是睡覺。試著看看這週哪幾天�
 
 ## 如果只能拿回半小時，你想從哪一格開始？
 
-[人生樹 5 分鐘練習](https://dreamsbloomer.com/life-tree-mastery)
+[人生樹 5 分鐘練習](https://dreamsbloomer.com/life-tree-mastery/)

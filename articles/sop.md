@@ -2,7 +2,7 @@
 
 築夢家｜部落格 · 團隊與管理 · Mickey Lu · 2026-12-31 整理
 
-[文章原址](https://dreamsbloomer.com/articles/sop) · [第 203 集直播 17:17](https://www.youtube.com/watch?v=5JX21MWSKNs&t=1037s)
+[文章原址](https://dreamsbloomer.com/articles/sop/) · [第 203 集直播 17:17](https://www.youtube.com/watch?v=5JX21MWSKNs&t=1037s)
 
 團隊裡每件事都得等你點頭嗎？從一張便利貼開始，把只有你知道的判斷寫給下一位接手的人。
 
@@ -42,4 +42,4 @@ Mickey 回顧，團隊接手內部運作後，他有大約三年的時間，可�
 
 ## 每週少一次來回確認，你想把時間留給哪件事？
 
-[人生樹 5 分鐘練習](https://dreamsbloomer.com/life-tree-mastery)
+[人生樹 5 分鐘練習](https://dreamsbloomer.com/life-tree-mastery/)

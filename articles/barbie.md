@@ -2,7 +2,7 @@
 
 築夢家｜築夢案例庫 · 創業品牌 · Mickey Lu · 2026-12-31 整理
 
-[文章原址](https://dreamsbloomer.com/articles/barbie) · [第 99 集直播 46:12](https://www.youtube.com/watch?v=zCw6sYs3rIo&t=2772s)
+[文章原址](https://dreamsbloomer.com/articles/barbie/) · [第 99 集直播 46:12](https://www.youtube.com/watch?v=zCw6sYs3rIo&t=2772s)
 
 電影散場後，我想起小時候在工廠玩過的芭比。這份回憶，能替美泰兒帶來多少生意？
 
@@ -63,4 +63,4 @@ Greta Gerwig 執導的《芭比》，連美泰兒自家的老闆都成了笑點�
 
 ## 換你經營芭比，會怎麼選？
 
-[挑戰 5 關互動](https://dreamsbloomer.com/articles/barbie#play)
+[挑戰 5 關互動](https://dreamsbloomer.com/articles/barbie/#play)

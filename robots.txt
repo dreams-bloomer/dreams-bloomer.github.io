@@ -26,3 +26,5 @@ User-agent: Bytespider
 Allow: /
 
 Sitemap: https://dreamsbloomer.com/sitemap-index.xml
+
+Sitemap: https://dreamsbloomer.com/video-sitemap.xml
